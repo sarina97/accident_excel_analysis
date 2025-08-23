@@ -78,7 +78,8 @@
 ## 📂 داده‌ها
 - 📊 داشبورد با **Microsoft Excel** ساخته شده است.  
 - 🗄 داده‌های خام در **Google Sheets / Google Drive** ذخیره شده‌اند.  
-- امکان به‌روزرسانی داشبورد با داده‌های جدید وجود دارد.  
+- امکان به‌روزرسانی داشبورد با داده‌های جدید وجود دارد.
+- https://docs.google.com/spreadsheets/d/1FGRc82YmuX6lqw4qb0_bfINNVI50XfwV/edit?usp=sharing&ouid=110179947137533180869&rtpof=true&sd=true
 
 ---
 
