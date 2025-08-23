@@ -16,7 +16,7 @@
 ---
 
 ## 📷 پیش‌نمایش داشبورد
-![Road Accident Dashboard](preview.png)
+![Road Accident Dashboard](image_preview.png)
 
 ---
 
