@@ -15,7 +15,9 @@
 
 ---
 
-## 📷 پیش‌نمایش داشبورد
+## 📷 پیش‌نمایش کلی داشبورد
+![Road Accident Dashboard](total_preview.png)
+## 📷 پیش‌نمایش شهری داشبورد
 ![Road Accident Dashboard](image_preview.png)
 
 ---
